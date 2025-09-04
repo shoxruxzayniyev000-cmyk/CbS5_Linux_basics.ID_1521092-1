@@ -57,6 +57,8 @@ Linux — это операционная система семейства Unix
 После короткого квиза можно копнуть немного глубже и начать изучать следующие полезные ресурсы:
 
 - Linux Bible, Christopher Negus;
+- Linux глазами хакера, Михаил Фленов
+- Linux. Книга рецептов. Всё необходимое для администраторов и пользователей, Карла Шредер
 - Linux Mastery: 100+ Exercises for Building Your Skills, Frank Anemaet;
 - https://www.linuxfoundation.org/blog/blog/classic-sysadmin-the-linux-filesystem-explained.
 
